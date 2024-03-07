@@ -16,6 +16,16 @@ These are some common sites that you can use to research the industry and craft 
 * [Cybersecurity Skills ](https://www.springboard.com/blog/cybersecurity/cybersecurity-skills/) - Springboard details 20 cybersecurity skills to get in order to jumpstart your cybersecurity career. 
 * [Best Cybersecurity Jobs for 2024](https://www.comptia.org/blog/the-top-9-jobs-in-cybersecurity) - CompTIA details the best cybersecurity jobs for 2024 and their strategy to get these jobs. 
 
+
+## Cybersecurity Career Market Research 🧰💡
+These are some common sites that you can use to research the industry for future-proofing your cybersecurity career!
+
+* [Cybersecurity Market Size & Share Analysis - Growth Trends & Forecasts (2024 - 2029)](https://www.mordorintelligence.com/industry-reports/cyber-security-market) - The cybersecurity market is defined based on the revenues generated from the solutions and services used in various end-user industries across the globe. The analysis is based on the market insights captured through secondary research and the primaries. The market also covers the major factors impacting its growth in terms of drivers and restraints.
+* [Cybersecurity - Worldwide](https://www.statista.com/outlook/tmo/cybersecurity/worldwide) - This report presents a comprehensive analysis and additional information on the Cybersecurity market.
+* [Global Cyber Security Market – Industry Trends and Forecast to 2031](https://www.linkedin.com/pulse/global-cyber-security-market-industry-trends-forecast-mzuie/) - The Global Cyber Security market is anticipated to rise at a considerable rate during the forecast period, between 2024 and 2031. In 2023, the market is growing at a steady rate and with the rising adoption of strategies by key players, the market is expected to rise over the projected horizon. 
+* [Polaris Market Research](https://www.polarismarketresearch.com/industry-analysis/cyber-security-market) - Cyber Security Market Size, Trends, Industry Analysis Report By Type (Enterprise, Network, Application, Endpoint, Others); By Deployment Model; By End-User; By Organization Size; By Solution; By Component; By Region; Segment Forecast, 2022 - 2030
+* [Mckinsey & Company Cybersecurity Report](https://www.mckinsey.com/capabilities/risk-and-resilience/our-insights/cybersecurity/new-survey-reveals-2-trillion-dollar-market-opportunity-for-cybersecurity-technology-and-service-providers) - Cyberattacks are proliferating, causing trillions of dollars of damage every year. The cybersecurity industry has a chance to step up and seize the opportunity.
+* [Frost & Sullivan Cybersecurity Report](https://store.frost.com/research/cyber-security-market) - Entire platform hosting multiple cybersecurity reports
 ***
 
 As the cybersecurity landscape shifts and turns, so will this wiki. Follow along and be part of a community that's all about growing, sharing, and supporting each other in this shared journey. Join my [network](https://forms.wix.com/ce65e9a0-c58f-4537-a3a7-707dae0802f9:dd8f1d1d-3cfa-43e8-ab53-7717a3dd20a4) today and let's work together to build your future, and of course make our networks and information assets secure.
