@@ -1,4 +1,4 @@
-Hey Friends 🌸
+_**Hey Friends 🌸**_
 
 I'm [Venicia](https://www.linkedin.com/in/veniciasolomons/), a dedicated professional in cyber and cloud security. In my current role, I dabble into a bit of cloud security architecture, I am the founder of [Cyber Queen](https://www.cyberqueen.org/), a CISSP, [Awarded Microsoft MVP](https://mvp.microsoft.com/en-US/mvp/profile/af437687-95fb-ed11-8f6d-000d3a560942) and a [LinkedIn Learning Instructor](https://www.linkedin.com/learning/instructors/venicia-solomons?u=0).
 
@@ -12,6 +12,12 @@ In this community, you can connect with like-minded individuals, participate in 
 
 
 ***
+**If you would rather follow along in the video training, watch it here 👇🏽**
+
+[How to Build Azure Cloud Security Skills☁️📋](https://youtu.be/D-upmCwfj78)
+
+***
+
 # Exploring Cybersecurity with Microsoft Security Academy: Training Levels, AI, and Career Development
 Cybersecurity is one of the best industries to start in right now, and with more businesses moving to the cloud, cloud security is becoming even more important. If you're interested in a career in this field or just want to level up your skills, you're in the right place! In this blog, I’ll walk you through some easy ways to get started in cloud security, focusing on cloud security and the awesome resources available from Microsoft, like the [Microsoft Security Academy](https://microsoft.github.io/PartnerResources/skilling/microsoft-security-academy). Plus, I’ll explain the different training levels from 100 to 400 and how AI is shaking things up in the world of cybersecurity.
 
